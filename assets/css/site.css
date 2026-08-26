@@ -2052,7 +2052,7 @@ textarea.w-input, textarea.w-select {
 
 @font-face {
   font-family: Visueltpro;
-  src: url("../6583eae012d5743aee72e061_VisueltPro-Regular.ttf") format("truetype");
+  src: url("../fonts/VisueltPro-Regular.ttf") format("truetype");
   font-weight: 400;
   font-style: normal;
   font-display: swap;
@@ -2060,7 +2060,7 @@ textarea.w-input, textarea.w-select {
 
 @font-face {
   font-family: Visueltpro;
-  src: url("../6583eae00a684cf24563a0b7_VisueltPro-Medium.ttf") format("truetype");
+  src: url("../fonts/VisueltPro-Medium.ttf") format("truetype");
   font-weight: 500;
   font-style: normal;
   font-display: swap;
@@ -2068,7 +2068,7 @@ textarea.w-input, textarea.w-select {
 
 @font-face {
   font-family: Visueltpro;
-  src: url("../6583eae0a7acf204612b4fc3_VisueltPro-Bold.ttf") format("truetype");
+  src: url("../fonts/VisueltPro-Bold.ttf") format("truetype");
   font-weight: 700;
   font-style: normal;
   font-display: swap;
@@ -2076,7 +2076,7 @@ textarea.w-input, textarea.w-select {
 
 @font-face {
   font-family: Visueltpro;
-  src: url("../6583eae0386619e51b89617d_VisueltPro-ExtraLight.ttf") format("truetype");
+  src: url("../fonts/VisueltPro-ExtraLight.ttf") format("truetype");
   font-weight: 200;
   font-style: normal;
   font-display: swap;
@@ -2084,7 +2084,7 @@ textarea.w-input, textarea.w-select {
 
 @font-face {
   font-family: Visueltpro;
-  src: url("../6583eae0058da26d60fd4516_VisueltPro-Light.ttf") format("truetype");
+  src: url("../fonts/VisueltPro-Light.ttf") format("truetype");
   font-weight: 300;
   font-style: normal;
   font-display: swap;
@@ -2092,7 +2092,7 @@ textarea.w-input, textarea.w-select {
 
 @font-face {
   font-family: Visueltpro;
-  src: url("../6583eae0f7e821f319bae658_VisueltPro-Thin.ttf") format("truetype");
+  src: url("../fonts/VisueltPro-Thin.ttf") format("truetype");
   font-weight: 100;
   font-style: normal;
   font-display: swap;
@@ -2100,7 +2100,7 @@ textarea.w-input, textarea.w-select {
 
 @font-face {
   font-family: Visueltpro;
-  src: url("../6583eae00811f7701cbdb3a1_VisueltPro-Black.ttf") format("truetype");
+  src: url("../fonts/VisueltPro-Black.ttf") format("truetype");
   font-weight: 900;
   font-style: normal;
   font-display: swap;
@@ -2176,7 +2176,7 @@ textarea.w-input, textarea.w-select {
 
 .w-checkbox-input--inputType-custom.w--redirected-checked {
   background-color: #3898ec;
-  background-image: url("https://d3e54v103j8qbb.cloudfront.net/static/custom-checkbox-checkmark.589d534424.svg");
+  background-image: url("../images/checkbox-checkmark.svg");
   background-position: 50%;
   background-repeat: no-repeat;
   background-size: cover;
@@ -2947,7 +2947,7 @@ a {
 
 .checkbox {
   background-color: #b8b8b8;
-  background-image: url("../6584c202c6db7952bfc5f8ff_np_circle_2713168_FFFFFF.svg");
+  background-image: url("../images/radio-circle.svg");
   background-position: 0%;
   background-repeat: no-repeat;
   background-size: contain;
@@ -2961,7 +2961,7 @@ a {
 
 .checkbox.w--redirected-checked {
   background-color: #27313d;
-  background-image: url("../6584c202c6db7952bfc5f8ff_np_circle_2713168_FFFFFF.svg");
+  background-image: url("../images/radio-circle.svg");
   background-position: 100%;
   background-size: contain;
   border: 2px solid #27313d;
@@ -3360,7 +3360,7 @@ a {
 
 .cookie-modal_radio_button.w--redirected-checked {
   background-color: #515750;
-  background-image: url("../6584c4b50604a1c5b0155498_radio__checkmark.svg");
+  background-image: url("../images/radio-checkmark.svg");
   background-position: 50%;
   background-repeat: no-repeat;
   background-size: .625rem;
@@ -3374,7 +3374,7 @@ a {
 .cookie-modal_radio_button.is-always-active {
   cursor: not-allowed;
   background-color: #515750;
-  background-image: url("../6584c4b50604a1c5b0155498_radio__checkmark.svg");
+  background-image: url("../images/radio-checkmark.svg");
   background-position: 45%;
   background-repeat: no-repeat;
   background-size: .625rem;
@@ -4872,4 +4872,20 @@ a {
   #w-node-_332c05c0-9e6c-3491-c307-64537d6d68f0-829675ce, #w-node-_4bf24b7f-a8f0-e360-d835-d3c72694f51c-2e778961, #w-node-_332c05c0-9e6c-3491-c307-64537d6d68f0-2e778961 {
     grid-area: span 1 / span 2 / span 1 / span 2;
   }
+}
+
+
+/* Local runtime: entrance instead of Webflow IX2 opacity:0 */
+@media (prefers-reduced-motion: no-preference) {
+  .reveal {
+    animation: noom-reveal 0.7s ease both;
+  }
+}
+@keyframes noom-reveal {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: none; }
+}
+
+.w-nav-menu.is-open {
+  display: block !important;
 }
