@@ -23,7 +23,7 @@ Open [http://localhost:8080](http://localhost:8080).
 | `js/site.js` | Nav, Lottie init, entrance |
 | `js/ghl-application-form.js` | Application Form → HighLevel |
 
-PT Sans still loads from Google Fonts. Cookie banner still loads Finsweet from jsDelivr.
+PT Sans still loads from Google Fonts. There is no cookie-consent banner.
 
 ## Application form → HighLevel
 
