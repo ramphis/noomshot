@@ -11,11 +11,9 @@
     var data = new FormData(form);
     return {
       formName: form.getAttribute("data-name") || "Application Form",
-      pageId: form.getAttribute("data-wf-page-id") || "",
-      elementId: form.getAttribute("data-wf-element-id") || "",
-      domain:
-        document.documentElement.getAttribute("data-wf-domain") ||
-        window.location.hostname,
+      pageId: "6581d4f0f90622c7829675ce",
+      elementId: "dab31d3f-4824-21dd-00b6-ee851e6bfc5f",
+      domain: window.location.hostname,
       sourceUrl: window.location.href,
       test: false,
       dolphin: false,
@@ -122,7 +120,6 @@
   function init() {
     var form = document.getElementById(FORM_ID);
     if (!form) return;
-    form.setAttribute("data-wf-ignore", "true");
     form.addEventListener("submit", onSubmit, true);
   }
 
